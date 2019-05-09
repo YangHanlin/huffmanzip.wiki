@@ -5,3 +5,4 @@ This wiki contains information for the principles that Huffmanzip is based on, t
 To get started, please refer to the wiki page list on the sidebar.
 
 > [WIP] The developer is also working on this wiki, which will be available later.
+
