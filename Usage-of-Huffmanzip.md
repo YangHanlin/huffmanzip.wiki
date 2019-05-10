@@ -1,4 +1,4 @@
-Huffmanzip supports basic usage as follows:
+Huffmanzip supports basic usage as follows, which is inspired by [GNU Gzip](https://www.gnu.org/software/gzip/) but still different from it.
 
 ``` shell
 huffmanzip [OPTION]... [FILE]...
