@@ -1,7 +1,7 @@
 Huffmanzip supports basic usage as follows:
 
 ``` shell
-$ huffmanzip [OPTION]... [FILE]...
+huffmanzip [OPTION]... [FILE]...
 ```
 
 The following is a list of options supported by Huffmanzip.
