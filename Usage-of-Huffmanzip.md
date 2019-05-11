@@ -12,11 +12,27 @@ The following is a list of options supported by Huffmanzip.
 | `--decompress`   | `-d`         | Decompress (rather than compress); when the filename of the given file ends with `.huffmanzip`, this option is implied |
 | `--help`         | `-h`         | Display help information and exit                            |
 | `--no-keep`      | `-k`         | Do not keep the original file; disabled by default           |
-| `--object FILE`  | `-o FILE`    | Specify the filename of object file (adding or removing `.huffmanzip` by default) |
+| `--output FILE`  | `-o FILE`    | Specify the filename of output file (adding or removing `.huffmanzip` by default) |
 | `--quiet`        | `-q`         | Suppress all warnings                                        |
 | `--verbose`      | `-v`         | Verbose mode (display more information)                      |
 | `--version`      | `-V`         | Display version information and exit                         |
 
-Note that the options are all case-sensitive, and on Windows `-` cannot be replaced with `/`.
+**Note:**
 
-When `FILE` is not specified or specified as `-`, the program will read data from standard input.
+- All options are case-sensitive;
+
+- When `FILE` is not specified or specified as `-`, the program will read from standard input;
+
+- Multiple short options (abbreviations) can be combined, for example
+
+  ```shell
+  huffmanzip -o example.huffmanzip -k -v example.txt
+  ```
+
+  and
+
+  ```shell
+  huffmanzip -okv example.huffmanzip example.txt
+  ```
+
+  are equivalent expressions (of course, you can use corresponding long options);
