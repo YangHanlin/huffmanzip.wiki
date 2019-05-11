@@ -9,7 +9,7 @@ To get started, please refer to the wiki page list on the sidebar.
 > | Page                                                         | Status            |
 > | ------------------------------------------------------------ | ----------------- |
 > | [Compressing using Huffman coding](https://github.com/YangHanlin/huffmanzip/wiki/Compressing-using-Huffman-coding) | Completed v0.1 |
-> | [Procedure of compressing](https://github.com/YangHanlin/huffmanzip/wiki/Procedure-of-compressing) | *Not started yet* |
+> | [Procedure of compressing](https://github.com/YangHanlin/huffmanzip/wiki/Procedure-of-compressing) | Completed v0.1 (partial) |
 > | [Structures of .huffmanzip files](https://github.com/YangHanlin/huffmanzip/wiki/Structures-of-.huffmanzip-files) | Completed v0.1 (partial) |
 > | [Usage of Huffmanzip](https://github.com/YangHanlin/huffmanzip/wiki/Usage-of-Huffmanzip) | Completed v0.1 |
 >
