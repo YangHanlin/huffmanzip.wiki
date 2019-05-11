@@ -32,10 +32,10 @@ This section contains the compressed data itself, i.e. the raw Huffman codes cor
 > huffhuffhuff
 > ```
 >
-> Given the Huffman codes for `h`, `u` and `f` to be respectively `00`, `01` and `1`, the compressed data will be (the last 2 bits mean nothing but a way to fill the space after the codes):
+> Given the Huffman codes for `h`, `u` and `f` to be respectively `00`, `01` and `1`, the compressed data will be (the last 6 bits mean nothing but a way to fill the space after the codes):
 >
 > ```
-> 0001 1100 0111 0001 1100
+> 0001 1100 0111 0001 1100 0000
 > ```
 >
 > rather than
