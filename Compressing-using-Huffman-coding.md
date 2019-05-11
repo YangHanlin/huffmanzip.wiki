@@ -19,3 +19,27 @@ It is evident that the more frequently the character appears, the shorter Huffma
 ## Huffmanzip's implementation
 
 Huffmanzip implements one of the variants of Huffman coding, namely **[adaptive Huffman coding](https://en.wikipedia.org/wiki/Adaptive_Huffman_coding)**.
+
+Adaptive Huffman coding differs from ordinary Huffman coding in the way Huffman trees are built. In ordinary Huffman coding, the Huffman tree is usually pre-built trees based on the analysis of a corpus, which is fixed and applicable for all known characters. However, in adaptive Huffman coding, the Huffman tree is dynamically built as files are being compressed.
+
+The procedure to dynamically build a Huffman tree can be briefly described as follows:
+
+1. Figure out the frequencies of each character (byte) in the original file and make them all trees with one node;
+2. Select the two nodes with the minimum weight and combine them into a larger tree with the sum of weights;
+3. Repeat Step 2 until there is only one tree left.
+
+Adaptive Huffman coding has both advantages and disadvantages, which is stated briefly below:
+
+**Advantages:**
+
+- When the occurrences of the file being compressed is quite simple (in the most extreme condition, only duplicates of the same character), the adaptive method will save more space and have a lower compress rate.
+
+**Disadvantages:**
+
+- As the Huffman tree is dynamically built, the performance of Huffmanzip may be poorer than other implementations based on ordinary Huffman coding;
+- As the Huffman tree is specialized and not applicable for all files, the specialized tree (at least the corresponding record) must be recorded in order to recover the original data, therefore, the compressed file may take up more space than those compressed with ordinary Huffman coding; in the case of very small files, compressing may even enlarge the file.
+
+Given the advantages and disadvantages of adapted Huffman coding, Huffmanzip has adopted this method because:
+
+1. Designed for general purposes, there is no such thing as a “corpus” for Huffmanzip to base its pre-built universal Huffman tree on;
+2. Huffmanzip is also one of the homework for my college course *Data Structures & Algorithms*, which is required to use adaptive method to lower the difficulty level.
