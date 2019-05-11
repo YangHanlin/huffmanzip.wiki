@@ -41,8 +41,9 @@ This section contains the compressed data itself, i.e. the raw Huffman codes cor
 > rather than
 >
 > ```
-> 0000 0000 0000 0001 0000 0001 0000 0001 0000 0000 0000 0001
-> 0000 0001 0000 0001 0000 0000 0000 0001 0000 0001 0000 0001
+> 0000 0000 0000 0001 0000 0001 0000 0001
+> 0000 0000 0000 0001 0000 0001 0000 0001
+> 0000 0000 0000 0001 0000 0001 0000 0001
 > ```
 >
 > (it is clear that this method does not reduce the file size, and mixes `u` and `f`)
