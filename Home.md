@@ -4,7 +4,7 @@ This wiki contains information for the principles that Huffmanzip is based on, t
 
 To get started, please refer to the wiki page list on the sidebar.
 
-> [WIP] All pages in this wiki are completed or partially completed. The status can be seem below:
+> [WIP] All pages in this wiki are completed or partially completed. The status can be seen below:
 >
 > | Page                                                         | Status            |
 > | ------------------------------------------------------------ | ----------------- |
