@@ -13,7 +13,6 @@ The following is a list of options supported by Huffmanzip.
 | `--help`         | `-h`         | Display help information and exit                            |
 | `--no-keep`      | `-k`         | Do not keep the original file; disabled by default           |
 | `--output FILE`  | `-o FILE`    | Specify the filename of output file (adding or removing `.huffmanzip` by default) |
-| `--quiet`        | `-q`         | Suppress all warnings                                        |
 | `--verbose`      | `-v`         | Verbose mode (display more information)                      |
 | `--version`      | `-V`         | Display version information and exit                         |
 
