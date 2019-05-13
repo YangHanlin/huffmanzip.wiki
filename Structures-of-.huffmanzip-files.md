@@ -9,10 +9,11 @@ The header is of a fixed 32-byte size. The header consists of several parts, as 
 | Offset | Size | Name                  | Description                                                  |
 | ------ | ---- | --------------------- | ------------------------------------------------------------ |
 | 0      | 4    | File signature        | The signature that indicates this is a `.huffmanzip` file. Always `0xaabbccdd`. |
-| 4      | 8    | Compressor identifier | The identifier of the compressor. For Huffmanzip, it is `HUFFMANZ` in ASCII. |
-| 12     | 4    | Compressor version    | The version number of the compressor (for verification of compatibility) as an unsigned 32-bit integer. |
-| 16     | 8    | Huffman tree size     | The size of the stored Huffman tree (in bytes) as an unsigned 64-bit integer. |
-| 24     | 8    | Data size             | The size of the compressed data (in bytes) as an unsigned 64-bit integer. |
+| 4      | 7    | Compressor identifier | The identifier of the compressor. For Huffmanzip, it is `HUFMANZ` in ASCII. |
+| 11     | 4    | Compressor version    | The version number of the compressor (for verification of compatibility) as an unsigned 32-bit integer. |
+| 15     | 8    | Huffman tree size     | The size of the stored Huffman tree (in bytes) as an unsigned 64-bit integer. |
+| 23     | 8    | Data size             | The size of the compressed data (in bytes) as an unsigned 64-bit integer. |
+| 31     | 1    | Last-byte mask        | A 8-bit mask to indicate the validity of each bit in the last byte of the data section. |
 
 ## Body
 
