@@ -15,6 +15,8 @@ The header is of a fixed 32-byte size. The header consists of several parts, as 
 | 23     | 8    | Data size             | The size of the compressed data (in bytes) as an unsigned 64-bit integer. |
 | 31     | 1    | Last-byte mask        | A 8-bit mask to indicate the validity of each bit in the last byte of the data section. |
 
+> Try using Huffmanzip to compress an empty file to get a `.huffmanzip` file containing only the header section.
+
 ## Body
 
 ### Huffman tree section
